@@ -1,0 +1,240 @@
+﻿@{
+    ViewBag.Title = "Login - Farmacia Mia";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@ViewBag.Title</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Raleway', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(-45deg, #ff4b5c, #007bff, #ff4b5c, #007bff);
+            background-size: 400% 400%;
+            animation: gradientMove 8s ease infinite;
+        }
+
+        @@keyframes gradientMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .login-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            width: 380px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            text-align: center;
+            position: relative;
+            animation: fadeInUp 1.2s ease;
+        }
+
+            .login-box img {
+                width: 100px;
+                margin-bottom: 10px;
+                animation: heartbeat 1.8s infinite;
+            }
+
+        .farmacia-mia {
+            font-size: 1.2em;
+            color: #2e7d6a;
+            font-weight: bold;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+            animation: fadeIn 1.2s;
+        }
+
+        @@keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #ff4b5c;
+            font-weight: bold;
+            animation: slideIn 1s ease;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 20px;
+            animation: slideIn 1s ease forwards;
+            display: flex;
+            justify-content: center;
+        }
+
+            .input-group:nth-child(2) {
+                animation-delay: 0.3s;
+            }
+
+            .input-group:nth-child(3) {
+                animation-delay: 0.6s;
+            }
+
+        @@keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .input-group i {
+            position: absolute;
+            top: 12px;
+            left: 10px;
+            color: #007bff;
+        }
+
+        .input-group input {
+            width: 220px;
+            padding: 10px 10px 10px 32px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            transition: all 0.3s;
+            font-size: 15px;
+        }
+
+            .input-group input:focus {
+                border-color: #007bff;
+                box-shadow: 0 0 10px rgba(0,123,255,0.4);
+                outline: none;
+            }
+
+        .btn-login {
+            width: 220px;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #ff4b5c, #007bff);
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            animation: bounceIn 1.2s ease;
+            transition: 0.3s;
+        }
+
+            .btn-login:hover {
+                transform: scale(1.05);
+                box-shadow: 0 0 15px rgba(255,75,92,0.8);
+            }
+
+        @@keyframes bounceIn {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            70% {
+                transform: scale(1.1);
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .register-link {
+            margin-top: 20px;
+            font-size: 14px;
+            animation: fadeIn 2s ease;
+        }
+
+            .register-link a {
+                color: #007bff;
+                font-weight: bold;
+                text-decoration: none;
+                transition: 0.3s;
+            }
+
+                .register-link a:hover {
+                    color: #ff4b5c;
+                    text-decoration: underline;
+                }
+
+        @@keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @@keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <img src="~/Content/Css/logo_mia_transparente.png" alt="Farmacia Mia Logo" />
+        <div class="farmacia-mia">Farmacia Mia</div>
+        <h2>Iniciar Sesión</h2>
+        <form action="@Url.Action("Login","Acceso")" method="post">
+            @if (ViewBag.Error != null)
+            {
+                <div style="color:red; margin-bottom:10px;">@ViewBag.Error</div>
+            }
+
+            @using (Html.BeginForm("Login", "Acceso", FormMethod.Post))
+            {
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" name="userOrEmail" placeholder="Correo o Usuario" required />
+                </div>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" name="password" placeholder="Contraseña" required />
+                </div>
+                <button type="submit" class="btn-login">Ingresar</button>
+            }
+            <div class="mt-4">
+                <div class="d-flex justify-content-center links">
+                    No tienes una cuenta <a href="@Url.Action("Registrar","Acceso")" class="ml-2">Registrarse</a>
+                </div>
+            </div>
+</body>
+</html>

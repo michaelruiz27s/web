@@ -1,0 +1,68 @@
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Proyecto de bd.dll.config
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Proyecto de bd.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Proyecto de bd.pdb
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csc.exe
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csc.exe.config
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csc.rsp
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csi.exe
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csi.exe.config
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\csi.rsp
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\vbc.exe
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\vbc.exe.config
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\vbc.rsp
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\VBCSCompiler.exe
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Antlr3.Runtime.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Newtonsoft.Json.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Helpers.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Mvc.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Optimization.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Razor.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.Deployment.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.Razor.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\WebGrease.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Helpers.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Mvc.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Optimization.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.Razor.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.Deployment.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\System.Web.WebPages.Razor.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Newtonsoft.Json.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Antlr3.Runtime.pdb
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.Helpers.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.Mvc.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.Optimization.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.Razor.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.WebPages.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\obj\Debug\Proyecto de bd.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\obj\Debug\Proyecto de bd.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\obj\Debug\Proyecto.53AEF4C2.Up2Date
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\obj\Debug\Proyecto de bd.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\obj\Debug\Proyecto de bd.pdb
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Buffers.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Memory.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\DELL\OneDrive\Escritorio\Proyecto bd\Proyecto de bd\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
